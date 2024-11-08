@@ -1,0 +1,1 @@
+/usr/bin/c++ -rdynamic CMakeFiles/DrawSampling.dir/draw_sampling.cpp.o -o DrawSampling  ../easycppogl/libeasycppogl.a /usr/lib/x86_64-linux-gnu/libglfw.so.3.4 /usr/lib/x86_64-linux-gnu/libassimp.so.5.4.1 -lpugixml -ldl -lpthread

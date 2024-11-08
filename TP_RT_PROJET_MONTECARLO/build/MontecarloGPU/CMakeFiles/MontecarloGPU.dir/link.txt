@@ -1,0 +1,1 @@
+/usr/bin/c++ -rdynamic CMakeFiles/MontecarloGPU.dir/montecarlo.cpp.o -o MontecarloGPU  ../bvh_gpu/libbvh_gpu.a ../easycppogl/libeasycppogl.a /usr/lib/x86_64-linux-gnu/libglfw.so.3.4 /usr/lib/x86_64-linux-gnu/libassimp.so.5.4.1 -lpugixml -ldl -lpthread
